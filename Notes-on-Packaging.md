@@ -1,10 +1,10 @@
-These are just some of the notes while reading the [live packaging document](http://w3ctag.github.io/packaging-on-the-web/), i.e., the draft edited by Jeni. The ["real" spec](http://w3ctag.github.io/packaging-on-the-web/#streamable-package-format) is part of the document, defining what it now calls a "Streamable Package Format".
+These are just some of the notes while reading the [live packaging document](http://www.w3.org/TR/web-packaging/), i.e., the draft edited by Jeni and published by the WebApps WG. The ["real" spec](http://www.w3.org/TR/web-packaging/#streamable-package-format) is part of the document, defining what it now calls a "Streamable Package Format".
 
 ## Initial notes from the spec
 
 ### Package format
 
-(See the [spec](http://w3ctag.github.io/packaging-on-the-web/#streamable-package-format))
+(See the [spec](http://www.w3.org/TR/web-packaging/#streamable-package-format))
 
 The format is consistent with [multipart media types](http://tools.ietf.org/html/rfc2046#section-5.1) but not defined as a multipart-* subtype (minor differences in requirements). It has its own media type: ``application/package`` (i.e., an EPUB-WEB could be something like ``application/epub+package``). Some details:
 
@@ -17,7 +17,7 @@ The format is consistent with [multipart media types](http://tools.ietf.org/html
 
 ### Fragment Identifier
 
-(See the [spec](http://w3ctag.github.io/packaging-on-the-web/#fragment-identifiers))
+(See the [spec](http://www.w3.org/TR/web-packaging/#fragment-identifiers))
 
 There is separate definition for a fragment identifier for a package (this would be "inherited" by an EPUB-WEB). The main idea is a set of ``;`` separated arguments, which are:
 
@@ -36,7 +36,7 @@ It looks as if this identifier can replace CFI; it actually should if the packag
 
 ### ``Package`` link relation
 
-(See the [spec](http://w3ctag.github.io/packaging-on-the-web/#package-link-relation))
+(See the [spec](http://www.w3.org/TR/web-packaging/#package-link-relation))
 
 A new link relation to be used with an HTML ``<link>`` element or an HTTP response header. It refers to a package; in our case it may, for example, link a landing page for a DOI page to an EPUB-WEB instance.
 
