@@ -11,9 +11,9 @@ The format is consistent with [multipart media types](http://tools.ietf.org/html
 * There is an (optional) overall package header at the beginning of the file, compatible with an HTTP header, i.e., compatible with [RFC2616](https://tools.ietf.org/html/rfc2616)
 * Each constituents "parts" are separated by a special boundary string; each part has a header following the same syntax, followed by CRLF, followed by the "payload". The header contains the media type for the payload (among other things)
 * Each payload can be a binary file; i.e., if necessary, a constituent can be compressed individually
-* There may be a ``Content-Location`` header for the package that refers to the "origin" of the package. Although it uses the term "Location", it may be used for the purpose of CID in the [notes on identification](https://github.com/w3c/epub.next/wiki/Identification). Alternatively, a specific header, e.g., ``X-CID`` could be used.
+* There may be a ``Content-Location`` header for the package that refers to the "origin" of the package. Although it uses the term "Location", it may be used for the purpose of CID in the [notes on identification](https://github.com/w3c/epubweb/wiki/Identification). Alternatively, a specific header, e.g., ``X-CID`` could be used.
 * Each part's header MUST include a ``Content-Location`` header, a relative URI with the the location of the package as a base. 
-	* Is this the same as the "CID-relative URI" as in the [identification node](https://github.com/w3c/epub.next/wiki/Identification)? Note exactly, because the CID is not (necessarily) the package's location...
+	* Is this the same as the "CID-relative URI" as in the [identification node](https://github.com/w3c/epubweb/wiki/Identification)? Note exactly, because the CID is not (necessarily) the package's location...
 
 ### Fragment Identifier
 
