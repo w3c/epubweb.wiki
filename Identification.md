@@ -16,6 +16,8 @@ In EPUB3 that would mean, for example, that the CID must be stored as part of th
 
 I.e., if an EPUB-WEB document refers to a CID-relative URI, and that URI cannot be dereferenced, the original URI in the IDMAP (if present) should be used. Also, if a general URI must be dereferenced, and that URI is present in the IDMAP, its CID-relative URI should be used instead.
 
+Note that the Web Packaging document offers some means that are somehow reminiscent of this scheme insofar as each part in a package is a relative URI based on the overall URI that is in the header of the whole package. The only exception is that the header there is (probably?) an HTTP URI, not sure how a canonical, non-HTTP URI fits into this picture. See [wiki page on packaging](https://github.com/w3c/epubweb/wiki).
+
 # Scenarios
 ## Cross references locally
 
