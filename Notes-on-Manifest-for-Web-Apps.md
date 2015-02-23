@@ -2,7 +2,7 @@ Some notes review of https://w3c.github.io/manifest/, especially from a digital 
 ##Notes on the Spec
 Very broad overview: 
 * This is a centralized place to store (specific) metadata in JSON-LD
-* Associating Metadata: The method for associating metadata, using <link> (and <meta> as fallback for older user agents)
+* Associating Metadata: The method for associating metadata, using `<link>` (and `<meta>` as fallback for older user agents)
 * Method for signaling that an app is installable (i.e. accessible for browsing), but does not standardize install (means of accessing top-level browsing context)
 * Navigation scope: URL that represents the scope of URLs that can be navigated within context, checked by algorithm – what does this do for us? Allows for deep linking and access to all content within scope, but offers alert (or similar) for elements out of scope (e.g. ads). This also enables linking across apps. (deep link = URL within scope of installed app). How does this work with [Packaging] (http://w3ctag.github.io/packaging-on-the-web/)?
 * Display Modes: Method for developer to specify UI, using 4 display modes. User may override the default (note: extreme relevance to DPUB and personalization). Each mode has a fallback (browser is last in chain). (DPUB should review the modes – are these sufficient (ARIA: does PF need to go through this as well?)
