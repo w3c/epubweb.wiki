@@ -1,0 +1,1 @@
+Some notes review of https://w3c.github.io/manifest/, especially from a digital publishing perspective. This document is working draft with a request for comment due by 5 March 2015. DPUB was specifically asked to provide comments by Web Apps (https://lists.w3.org/Archives/Public/public-webapps/2015JanMar/0614.html).
