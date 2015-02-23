@@ -11,7 +11,7 @@ Very broad overview:
 * Members of the manifest: Manifest is JSON document that contains startup parameters and application defaults for when a web application is launched. It contains the following elements: 
 * Name, short_name, scope, icons, display, orientation, start_url, density (pixel density of icon), sizes (member of icon), src (icon), type (icon MIMEtype)
 * Many details regarding security
-## Questions for DPUB
+##Questions for DPUB
 * [Scope] (https://w3c.github.io/manifest/#scope-member): is this sufficient for digital pub?
 * [Display Mode] (https://w3c.github.io/manifest/#display-modes): note connection to personalization
 * [Manifest Members](https://w3c.github.io/manifest/#manifest-and-its-members) Are additional members (example additional metadata about publication) of this set required to support digital publications? Should we attempt to link to other data about publication?
