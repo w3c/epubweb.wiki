@@ -15,4 +15,4 @@ Very broad overview:
 ## Questions for DPUB
 * [Scope] (https://w3c.github.io/manifest/#scope-member): is this sufficient for digital pub?
 * [Display Mode] (https://w3c.github.io/manifest/#display-modes): note connection to personalization
-* [Manifest Members](https://w3c.github.io/manifest/#manifest-and-its-members) Are additional members (example additional metadata about publication) of this set required to support digital publications? Should we attempt to link to other data about publication?
+* [Manifest Members](https://w3c.github.io/manifest/#manifest-and-its-members) Are additional members (example additional metadata about publication) of this set required to support digital publications? Should we attempt to link to other data about publication? (We probably do not want to include detailed metadata here; rather in other places.)
