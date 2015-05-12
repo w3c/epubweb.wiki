@@ -1,4 +1,6 @@
-This is just jotting down my (***very limited***) understanding on Web Workers and Service Workers and how they would/could influence the future of EPUB-WEB. 
+This is just jotting down my (***very limited***) understanding on Web Workers and Service Workers and how they would/could influence the future of EPUB-WEB. Very drafty, any comments/updates are welcome!
+
+Note that this is also relevant to issue [#29](https://github.com/w3c/epubweb/issues/29).
 
 ## Web Workers ##
 
