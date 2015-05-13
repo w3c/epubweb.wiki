@@ -29,6 +29,9 @@ There are more additional features, but those are not directly relevant to the m
 
 It is conceivable that a Service Worker, combined with the OCF File System Container (which may be part of EPUB3.1) or something similar could play the rule of an ebook reading system without any kind of packaging (although some files may be compressed). The Service Worker's "scope" would be the ebook content (i.e., the whole book would loaded into the cache); the main "reading" cycle thread would handle the content as any other Web page, regardless on whether the page would have to be downloaded or not. In other words, the off-line vs. on-line can be handled by a Service Worker.
 
+See also [Brady's email on that](http://www.w3.org/mid/CAH_p_eVtjbwmweRoK5Da7W65XWnYomRLxrYHFm4tL-Hg+FJJcQ@mail.gmail.com).
+
+
 Note that, in that package-less approach the manifest file is still of importance. That would determine what should be in the scope or not, for example…
 
-Note that both Web Workers and Service Workers are at the bleeding edge of current Web development, and they are still rough at the edges. I have not idea how long it will take for them to become stable enough to rely upon for something like EPUB-WEB…
+Both Web Workers and Service Workers are at the bleeding edge of current Web development, and they are still rough at the edges. I have not idea how long it will take for them to become stable enough to rely upon for something like EPUB-WEB…
