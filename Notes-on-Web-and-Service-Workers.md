@@ -35,3 +35,10 @@ See also [Brady's email on that](http://www.w3.org/mid/CAH_p_eVtjbwmweRoK5Da7W65
 Note that, in that package-less approach the manifest file is still of importance. That would determine what should be in the scope or not, for example…
 
 Both Web Workers and Service Workers are at the bleeding edge of current Web development, and they are still rough at the edges. I have not idea how long it will take for them to become stable enough to rely upon for something like EPUB-WEB…
+
+### Random comments & Notes ###
+
+Service Workers have additional security concerns.
+
+* Service workers, if my understanding is correct, must be connected through HTTPS (and not HTTP). 
+* There is a same origin restriction. The main javascript running in a page and the (registered) service workers should have the same origin. This may have some consequences on how a full reading system is deployed (if it is deployed, at the start at least, through some javascript add-ons)
